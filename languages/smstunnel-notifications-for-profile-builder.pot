@@ -1,0 +1,350 @@
+# Copyright (C) 2026 SMSTunnel.io
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-22T15:40:17+00:00\n"
+"Project-Id-Version: SMSTunnel Notifications for Profile Builder 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/smstunnel-notifications-for-profile-builder\n"
+"X-Domain: smstunnel-notifications-for-profile-builder\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: smstunnel-notifications-for-profile-builder.php:3
+#: smstunnel-notifications-for-profile-builder.php:1236
+msgid "SMSTunnel Notifications for Profile Builder"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: smstunnel-notifications-for-profile-builder.php:4
+msgid "https://smstunnel.io/wordpress/"
+msgstr ""
+
+#. Description of the plugin
+#: smstunnel-notifications-for-profile-builder.php:5
+msgid "Text Profile Builder users when they register, when their account is active or when their password is changed, and yourself when someone registers, through your own phone via SMSTunnel. Optional end-to-end encryption."
+msgstr ""
+
+#. Author of the plugin
+#: smstunnel-notifications-for-profile-builder.php:7
+msgid "SMSTunnel.io"
+msgstr ""
+
+#. Author URI of the plugin
+#: smstunnel-notifications-for-profile-builder.php:8
+msgid "https://smstunnel.io"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:160
+msgid "Hi {first_name}, thanks for registering at {site_name}."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:162
+msgid "Hi {first_name}, thanks for registering at {site_name}. Check your e-mail and open the link in it to confirm your address."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:164
+msgid "Hi {first_name}, your {site_name} account is active. You can log in now."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:166
+msgid "Hi {first_name}, the password of your {site_name} account was changed. If it was not you, contact us."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:169
+msgid "New member on {site_name}: {display_name} ({email})."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:214
+msgid "The field key can only have letters, digits, \"_\" and \"-\". The previous field is kept."
+msgstr ""
+
+#. translators: %s: a number as typed
+#: smstunnel-notifications-for-profile-builder.php:224
+#, php-format
+msgid "%s cannot be texted. Write it with the country code, for example +40712345678. It gets no texts until it is corrected."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:331
+msgid "<strong>SMSTunnel Notifications for Profile Builder</strong> requires the <strong>SMSTunnel</strong> plugin to be installed and active."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:339
+msgid "<strong>SMSTunnel Notifications for Profile Builder</strong> requires the <strong>Profile Builder</strong> plugin (4.0 or later) to be installed and active. Texts are paused until it is."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:357
+msgid "Get it on Google Play"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:368
+msgid "You also need the SMSTunnel app on your phone."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:988
+msgid "member"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1080
+#: smstunnel-notifications-for-profile-builder.php:1207
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1090
+#: smstunnel-notifications-for-profile-builder.php:1215
+msgid "Registered"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1091
+#: smstunnel-notifications-for-profile-builder.php:1216
+msgid "Confirm the e-mail address"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1092
+#: smstunnel-notifications-for-profile-builder.php:1217
+msgid "Account active"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1093
+#: smstunnel-notifications-for-profile-builder.php:1218
+msgid "Password changed"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1094
+#: smstunnel-notifications-for-profile-builder.php:1227
+msgid "New member"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1095
+msgid "Several members at once"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1104
+msgid "Sent to SMSTunnel"
+msgstr ""
+
+#. translators: %s: the reason SMSTunnel gave
+#: smstunnel-notifications-for-profile-builder.php:1107
+#, php-format
+msgid "Not sent: %s"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1107
+msgid "Not sent: SMSTunnel did not accept it."
+msgstr ""
+
+#. translators: %s: user meta key of the phone field
+#: smstunnel-notifications-for-profile-builder.php:1110
+#, php-format
+msgid "Not sent: no number in the member's \"%s\" field."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1112
+msgid "Not sent: the number has no country code (it must start with + or 00)."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1114
+msgid "Not sent: not a number that can be texted (not valid, or premium-rate)."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1116
+msgid "Not sent: the SMSTunnel plugin is not active."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1118
+msgid "Not sent: SMSTunnel is not linked to your phone yet."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1120
+msgid "Not sent: choose the phone field above first."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1122
+msgid "Not sent: the account waits for an administrator's approval in Profile Builder."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1124
+msgid "Not sent: the account was deleted before the request ended."
+msgstr ""
+
+#. translators: 1: number of sign-ups confirmed, 2: the most that get texts
+#: smstunnel-notifications-for-profile-builder.php:1128
+#, php-format
+msgid "Not sent: %1$s sign-ups were confirmed in one go; texts go only when at most %2$d are confirmed at once."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1130
+msgid "Not sent: this number got a text for another member in the last 24 hours."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1132
+msgid "Not sent: this member already got this text as often as it is sent in 24 hours."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1134
+msgid "Not sent: too many forms were sent at the same moment."
+msgstr ""
+
+#. translators: %d: members texted per hour
+#: smstunnel-notifications-for-profile-builder.php:1138
+#, php-format
+msgid "Not sent: %d members were already texted in the last hour."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1140
+msgid "Not sent: none of your numbers can be texted."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1142
+msgid "Not sent: the message is empty."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1152
+#: smstunnel-notifications-for-profile-builder.php:1153
+msgid "SMS for Profile Builder"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1194
+msgid "Not used now: Profile Builder's \"Email Confirmation\" setting is on, so the next two texts are used."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1197
+msgid "Not used now: Profile Builder's \"Email Confirmation\" setting is off."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1200
+msgid "Not sent to members who still wait for an administrator's approval in Profile Builder."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1221
+msgid "When someone registers on a Profile Builder form and the account exists at once."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1222
+msgid "When someone registers and has to open the link in Profile Builder's e-mail. The text never contains that link."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1223
+msgid "When the e-mail address is confirmed, by the member or by you, and the account can be used."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1224
+msgid "When the password is changed on Profile Builder's recover-password or edit-profile form."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1230
+msgid "When someone registers on a Profile Builder form (with \"Email Confirmation\" on: when they confirm the address). Not for members you add or confirm yourself."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1247
+msgid "SMSTunnel is not linked to your phone yet, so no text is sent."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1248
+msgid "Link your phone"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1253
+msgid "Choose the phone field below; until then members get no texts. If your registration form has no such field yet, add one of type \"Input\" to it in Profile Builder."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1256
+msgid "This add-on works with the Profile Builder plugin. Each text goes to one member, about their own account, or to your own numbers. Each one is off until you turn it on."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1261
+msgid "Member's number"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1264
+msgid "Phone field"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1267
+msgid "Choose a field"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1271
+msgid "Another field key:"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1273
+msgid "Another field key"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1274
+msgid "The Profile Builder field (its meta name) where members type their mobile number. Only numbers written with the country code, starting with + or 00 (for example +40712345678), get a text; ask for that format in the field's label. Members without a number that can be texted are skipped and listed below."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1279
+msgid "Texts to the member"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1280
+#: smstunnel-notifications-for-profile-builder.php:1302
+msgid "Placeholders:"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1301
+msgid "Texts to you"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1308
+msgid "Your numbers"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1311
+msgid "One number per line, with the country code. Each of them gets the text below."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1333
+msgid "Last texts"
+msgstr ""
+
+#. translators: %d: number of entries kept
+#: smstunnel-notifications-for-profile-builder.php:1336
+#, php-format
+msgid "The last %d texts this add-on handled, sent or not. The words of the texts are not kept."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1339
+msgid "None yet."
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1344
+msgid "When"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1345
+msgid "Text"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1346
+#: smstunnel-notifications-for-profile-builder.php:1364
+msgid "Member"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1347
+msgid "To"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1348
+msgid "Result"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1360
+msgid "(deleted)"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1364
+msgid "You"
+msgstr ""
+
+#: smstunnel-notifications-for-profile-builder.php:1383
+msgid "Clear the list"
+msgstr ""
